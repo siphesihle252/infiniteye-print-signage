@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Print and signage solutions from Infiniteye Print & Signage. Contact the team on WhatsApp for a quotation.">
+  <title>Infiniteye Print & Signage | Print. Design. Brand. Inspire.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#111827;--muted:#64748b;--blue:#0877e8;--cyan:#05aeea;--pink:#e6007e;--yellow:#ffd500;--paper:#f7f9fc;--line:#e5eaf1;--white:#fff;--radius:22px;--shadow:0 18px 55px rgba(15,23,42,.10)}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:'DM Sans',sans-serif;color:var(--ink);background:#fff;line-height:1.6}a{color:inherit;text-decoration:none}button{font:inherit}.container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .topline{height:5px;background:linear-gradient(90deg,var(--cyan),#0877e8,var(--pink),var(--yellow),#111)}
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(14px);border-bottom:1px solid rgba(229,234,241,.8)}.nav{height:82px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;min-width:0}.brand img{width:188px;height:auto;display:block}.navlinks{display:flex;align-items:center;gap:29px;font-size:14px;font-weight:700;color:#344054}.navlinks a:hover{color:var(--blue)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;border-radius:999px;padding:13px 20px;font-weight:800;cursor:pointer;transition:.2s}.nav-cta,.btn-primary{background:var(--blue);color:#fff;box-shadow:0 9px 22px rgba(8,119,232,.22)}.nav-cta:hover,.btn-primary:hover{background:#0566c8;transform:translateY(-2px)}.menu-toggle{display:none;background:#f1f5f9;border:0;border-radius:12px;padding:10px;color:var(--ink)}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 86% 18%,rgba(5,174,234,.12),transparent 26%),radial-gradient(circle at 12% 90%,rgba(230,0,126,.07),transparent 24%),linear-gradient(135deg,#f8fbff 0%,#fff 54%,#f5f9ff 100%);padding:86px 0 78px}.hero:after{content:"";position:absolute;width:430px;height:430px;border:1px solid rgba(8,119,232,.12);border-radius:50%;right:-160px;bottom:-230px;box-shadow:0 0 0 35px rgba(8,119,232,.025),0 0 0 75px rgba(8,119,232,.02)}.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:54px;align-items:center;position:relative;z-index:1}.eyebrow{display:inline-flex;align-items:center;gap:9px;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}.eyebrow:before{content:"";width:25px;height:3px;background:linear-gradient(90deg,var(--cyan),var(--pink),var(--yellow));border-radius:5px}.hero h1{font-family:'Space Grotesk',sans-serif;font-size:clamp(42px,5.6vw,70px);line-height:1.04;letter-spacing:-.055em;margin:20px 0}.hero h1 span{color:var(--blue)}.hero p{font-size:18px;line-height:1.75;color:#536174;max-width:570px;margin:0 0 30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-outline{border:1px solid #cbd5e1;background:#fff;color:var(--ink)}.btn-outline:hover{border-color:var(--blue);color:var(--blue)}.hero-note{display:flex;align-items:center;gap:12px;margin-top:28px;color:#64748b;font-size:13px;font-weight:600}.mini-dots{display:flex;gap:4px}.mini-dots i{width:8px;height:8px;border-radius:50%;display:block}.mini-dots i:nth-child(1){background:var(--cyan)}.mini-dots i:nth-child(2){background:var(--pink)}.mini-dots i:nth-child(3){background:var(--yellow)}.mini-dots i:nth-child(4){background:#111}
+    .visual{min-height:420px;position:relative;display:grid;place-items:center}.print-board{width:min(100%,470px);height:350px;background:#111827;border-radius:28px;padding:24px;box-shadow:0 30px 70px rgba(15,23,42,.22);transform:rotate(2deg);position:relative;overflow:hidden}.print-board:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 10%,rgba(5,174,234,.5),transparent 32%),linear-gradient(140deg,transparent 35%,rgba(230,0,126,.22) 100%)}.board-inner{height:100%;border:1px solid rgba(255,255,255,.25);border-radius:17px;position:relative;z-index:1;padding:27px;display:flex;flex-direction:column;justify-content:space-between;color:#fff}.board-label{font-size:10px;letter-spacing:.22em;font-weight:800;color:#b7c7d9}.board-title{font-family:'Space Grotesk';font-size:45px;line-height:1;letter-spacing:-.05em;font-weight:700}.board-title span{color:#4cbcff}.board-sub{font-size:12px;letter-spacing:.22em;font-weight:700}.colour-bar{height:9px;width:100%;border-radius:10px;background:linear-gradient(90deg,var(--cyan) 0 25%,#0877e8 25% 50%,var(--pink) 50% 75%,var(--yellow) 75%)}.floating-card{position:absolute;background:#fff;padding:15px 18px;border-radius:17px;box-shadow:var(--shadow);font-size:12px;font-weight:800;display:flex;align-items:center;gap:10px}.floating-card.one{top:27px;right:-8px}.floating-card.two{bottom:28px;left:-18px}.float-icon{width:35px;height:35px;border-radius:11px;background:#eaf4ff;color:var(--blue);display:grid;place-items:center;font-size:18px}
+    .trust-strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:20px 0}.trust-inner{display:flex;align-items:center;justify-content:center;gap:34px;flex-wrap:wrap;color:#64748b;font-size:12px;font-weight:800;letter-spacing:.13em;text-transform:uppercase}.trust-inner span{display:flex;align-items:center;gap:9px}.trust-inner b{width:7px;height:7px;border-radius:50%;background:var(--pink)}
+    section{padding:88px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 45px}.section-head .eyebrow{justify-content:center}.section-head h2{font:700 clamp(31px,4vw,46px)/1.12 'Space Grotesk',sans-serif;letter-spacing:-.045em;margin:16px 0}.section-head p{color:var(--muted);margin:0;font-size:16px}.services{background:var(--paper)}.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:27px;min-height:230px;transition:.22s}.service-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#c9def8}.service-icon{width:52px;height:52px;border-radius:16px;display:grid;place-items:center;font-size:24px;margin-bottom:23px;background:#eaf4ff}.service-card:nth-child(2) .service-icon{background:#fff0f7}.service-card:nth-child(3) .service-icon{background:#fff9d9}.service-card:nth-child(4) .service-icon{background:#e8fbff}.service-card:nth-child(5) .service-icon{background:#f1edff}.service-card:nth-child(6) .service-icon{background:#edf9f0}.service-card h3{font:700 19px 'Space Grotesk',sans-serif;margin:0 0 9px}.service-card p{color:var(--muted);font-size:14px;margin:0}
+    .about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:65px;align-items:center}.about-art{min-height:370px;border-radius:28px;background:linear-gradient(145deg,#0d1b2e,#172d49);position:relative;overflow:hidden;padding:34px;color:#fff;display:flex;flex-direction:column;justify-content:space-between}.about-art:before,.about-art:after{content:"";position:absolute;border:1px solid rgba(255,255,255,.16);border-radius:50%;width:370px;height:370px;right:-110px;top:-120px}.about-art:after{width:280px;height:280px;right:-60px;top:-75px;border-color:rgba(5,174,234,.4)}.art-word{font:700 43px/1 'Space Grotesk';letter-spacing:-.06em;position:relative;z-index:1}.art-word span{color:#4cbcff}.art-bottom{position:relative;z-index:1;display:flex;align-items:end;justify-content:space-between}.art-bottom small{letter-spacing:.16em;font-weight:800;color:#b9c8d9}.art-cmyk{display:flex;gap:5px}.art-cmyk i{display:block;width:13px;height:50px;border-radius:8px}.art-cmyk i:nth-child(1){background:var(--cyan)}.art-cmyk i:nth-child(2){background:#0877e8}.art-cmyk i:nth-child(3){background:var(--pink)}.art-cmyk i:nth-child(4){background:var(--yellow)}.about-copy .eyebrow{margin-bottom:15px}.about-copy h2{font:700 clamp(32px,4vw,45px)/1.12 'Space Grotesk';letter-spacing:-.045em;margin:0 0 18px}.about-copy p{color:var(--muted);margin:0 0 15px}.check-list{list-style:none;padding:0;margin:24px 0 0;display:grid;gap:12px}.check-list li{display:flex;align-items:center;gap:11px;font-weight:700;font-size:14px}.check{width:22px;height:22px;border-radius:50%;display:grid;place-items:center;background:#e7f5ff;color:var(--blue);font-size:13px;flex:none}
+    .gallery{background:#f8fafc}.gallery-grid{display:grid;grid-template-columns:1.15fr .85fr .85fr;grid-template-rows:190px 190px;gap:14px}.gallery-tile{border-radius:19px;overflow:hidden;position:relative;padding:22px;color:#fff;display:flex;align-items:end;background:#13253b}.gallery-tile:first-child{grid-row:span 2;background:linear-gradient(145deg,#10233b,#0877e8)}.gallery-tile:nth-child(2){background:linear-gradient(135deg,#e6007e,#8d145f)}.gallery-tile:nth-child(3){background:linear-gradient(135deg,#f6c900,#ed7d00)}.gallery-tile:nth-child(4){background:linear-gradient(135deg,#06a8d8,#124b86)}.gallery-tile:nth-child(5){background:linear-gradient(135deg,#202b3d,#56657a)}.tile-shape{position:absolute;inset:20px 20px auto auto;width:100px;height:100px;border:1px solid rgba(255,255,255,.4);border-radius:24px;transform:rotate(18deg);box-shadow:0 0 0 14px rgba(255,255,255,.07),0 0 0 29px rgba(255,255,255,.04)}.gallery-tile:first-child .tile-shape{width:190px;height:190px;right:40px;top:30px;border-radius:50%}.gallery-tile strong{position:relative;z-index:1;font:700 20px 'Space Grotesk'}.gallery-tile small{display:block;font:500 11px 'DM Sans';opacity:.8;margin-top:4px}.gallery-note{text-align:center;color:#8793a3;font-size:12px;margin-top:18px}
+    .cta-band{padding:0 0 88px;background:#f8fafc}.cta-panel{border-radius:28px;background:#101827;color:#fff;padding:52px 55px;display:flex;align-items:center;justify-content:space-between;gap:30px;position:relative;overflow:hidden}.cta-panel:after{content:"";position:absolute;width:330px;height:330px;border:1px solid rgba(255,255,255,.1);border-radius:50%;right:18%;top:-220px;box-shadow:0 0 0 35px rgba(255,255,255,.025),0 0 0 70px rgba(255,255,255,.02)}.cta-panel>div{position:relative;z-index:1}.cta-panel h2{font:700 clamp(28px,3.5vw,39px)/1.12 'Space Grotesk';letter-spacing:-.04em;margin:0 0 10px}.cta-panel p{color:#b8c5d4;margin:0}.cta-panel .btn{white-space:nowrap;position:relative;z-index:1;background:#fff;color:#111827}.cta-panel .btn:hover{background:#eaf4ff}
+    footer{background:#0b1220;color:#fff;padding:48px 0 25px}.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:45px}.footer-logo{width:190px;background:#fff;border-radius:10px;padding:5px}.footer-intro p{color:#9eacbd;font-size:14px;max-width:340px}.footer-col h4{font-size:13px;letter-spacing:.12em;text-transform:uppercase;margin:6px 0 18px}.footer-col a,.footer-col p{display:block;color:#aab6c5;font-size:14px;margin:9px 0}.footer-col a:hover{color:#fff}.copyright{border-top:1px solid rgba(255,255,255,.1);margin-top:38px;padding-top:20px;color:#8290a2;font-size:12px;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .wa-float{position:fixed;right:22px;bottom:22px;z-index:30;width:62px;height:62px;border-radius:50%;display:grid;place-items:center;background:#20c766;color:#fff;box-shadow:0 12px 30px rgba(32,199,102,.35);transition:.2s}.wa-float:hover{transform:translateY(-4px) scale(1.03)}.wa-float svg{width:30px;height:30px;fill:currentColor}.wa-label{position:absolute;right:73px;background:#101827;color:#fff;padding:8px 12px;border-radius:9px;font-size:12px;font-weight:800;white-space:nowrap;opacity:0;transform:translateX(5px);transition:.2s;pointer-events:none}.wa-float:hover .wa-label{opacity:1;transform:translateX(0)}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:20px}.hero-copy{text-align:center}.hero-copy .eyebrow,.hero-actions,.hero-note{justify-content:center}.hero p{margin-left:auto;margin-right:auto}.visual{min-height:390px}.service-grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr;gap:38px}.about-art{min-height:300px}.footer-grid{grid-template-columns:1fr 1fr}.footer-intro{grid-column:span 2}}
+    @media(max-width:680px){.container{width:min(100% - 30px,1160px)}.nav{height:70px}.brand img{width:150px}.menu-toggle{display:block}.nav-cta{display:none}.navlinks{display:none;position:absolute;left:0;right:0;top:70px;background:#fff;padding:18px 22px 22px;border-bottom:1px solid var(--line);box-shadow:0 18px 25px rgba(15,23,42,.08);flex-direction:column;align-items:stretch;gap:0}.navlinks.open{display:flex}.navlinks a{padding:12px 0;border-bottom:1px solid #f0f3f7}.hero{padding:64px 0 48px}.hero h1{font-size:44px}.hero p{font-size:16px}.hero-actions{flex-direction:column}.hero-actions .btn{width:100%}.visual{min-height:310px}.print-board{height:260px;padding:15px}.board-inner{padding:20px}.board-title{font-size:34px}.floating-card.one{right:-3px;top:4px}.floating-card.two{left:-4px;bottom:8px}.trust-inner{gap:14px 22px;font-size:10px}.trust-inner span{gap:6px}section{padding:65px 0}.section-head{margin-bottom:30px}.service-grid{grid-template-columns:1fr}.service-card{min-height:auto}.about-art{min-height:260px;padding:25px}.art-word{font-size:35px}.gallery-grid{grid-template-columns:1fr 1fr;grid-template-rows:180px 150px 150px}.gallery-tile:first-child{grid-column:span 2;grid-row:auto}.gallery-tile strong{font-size:16px}.cta-band{padding-bottom:65px}.cta-panel{padding:35px 25px;align-items:flex-start;flex-direction:column}.cta-panel .btn{width:100%}.footer-grid{grid-template-columns:1fr;gap:25px}.footer-intro{grid-column:auto}.copyright{flex-direction:column}.wa-float{width:56px;height:56px;right:15px;bottom:15px}}
+  </style>
+</head>
+<body>
+  <div class="topline"></div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Infiniteye home"><img src="assets/infiniteye-logo-concept.png" alt="Infiniteye Print and Signage logo concept"></a>
+      <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#work">Our work</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="nav-cta" href="https://wa.me/27784193589?text=Hi%20Infiniteye%20Print%20%26%20Signage%2C%20I%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener">Chat on WhatsApp <span aria-hidden="true">↗</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Print · Design · Brand · Inspire</div>
+          <h1>Make your brand <span>impossible</span> to ignore.</h1>
+          <p>Bring your ideas to life with print and signage solutions that help your business stand out. Tell us what you have in mind and let's make it visible.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="https://wa.me/27784193589?text=Hi%20Infiniteye%20Print%20%26%20Signage%2C%20I%20would%20like%20to%20request%20a%20quotation." target="_blank" rel="noopener">Request a quote <span aria-hidden="true">↗</span></a>
+            <a class="btn btn-outline" href="#services">Explore services <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-note"><span class="mini-dots"><i></i><i></i><i></i><i></i></span> Creative print and signage solutions · Bellville, Cape Town</div>
+        </div>
+        <div class="visual" aria-label="Decorative print and signage visual">
+          <div class="print-board"><div class="board-inner"><div class="board-label">YOUR BRAND, IN FULL COLOUR</div><div><div class="board-title">MAKE IT<br><span>VISIBLE.</span></div><div class="board-sub">PRINT · DESIGN · SIGNAGE</div></div><div class="colour-bar"></div></div></div>
+          <div class="floating-card one"><span class="float-icon">✦</span><span>Ideas into impact</span></div>
+          <div class="floating-card two"><span class="float-icon">▧</span><span>Make your mark</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip"><div class="container trust-inner"><span><b></b> Creative solutions</span><span><b></b> Bold brand visibility</span><span><b></b> Personal service</span><span><b></b> WhatsApp enquiries</span></div></div>
+
+    <section class="services" id="services">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">What we can help with</div><h2>Print that gets you noticed.</h2><p>From everyday business essentials to standout promotional displays, explore the services you can enquire about.</p></div>
+        <div class="service-grid">
+          <article class="service-card"><div class="service-icon">▤</div><h3>Business printing</h3><p>Professional printed materials for everyday business communication and promotion.</p></article>
+          <article class="service-card"><div class="service-icon">▧</div><h3>Banners & displays</h3><p>Promotional graphics to help your message stand out at events, shops and campaigns.</p></article>
+          <article class="service-card"><div class="service-icon">✦</div><h3>Signage</h3><p>Visual signage ideas to help customers find you and recognise your business.</p></article>
+          <article class="service-card"><div class="service-icon">▱</div><h3>Stickers & labels</h3><p>Branded labels and stickers for packaging, products and promotional use.</p></article>
+          <article class="service-card"><div class="service-icon">◈</div><h3>Branding & design</h3><p>Creative visual materials that help communicate a consistent brand identity.</p></article>
+          <article class="service-card"><div class="service-icon">▣</div><h3>Custom print enquiries</h3><p>Have something different in mind? Send your brief and ask what is possible.</p></article>
+        </div>
+        <p class="gallery-note">Service categories are draft suggestions and must be confirmed by Infiniteye before publication.</p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-art"><div class="board-label">INFINITEYE PRINT & SIGNAGE</div><div class="art-word">YOUR IDEA.<br><span>OUR CANVAS.</span></div><div class="art-bottom"><small>PRINT · DESIGN · BRAND · INSPIRE</small><div class="art-cmyk"><i></i><i></i><i></i><i></i></div></div></div>
+        <div class="about-copy"><div class="eyebrow">A little about us</div><h2>Give your ideas a bigger presence.</h2><p>Infiniteye Print & Signage helps bring business ideas and brand messages into the real world through print and visual communication.</p><p>Whether you're preparing a promotion, refreshing your business materials or exploring signage, start a conversation with the team and share what you need.</p><ul class="check-list"><li><span class="check">✓</span> Enquire directly with the team</li><li><span class="check">✓</span> Discuss your project requirements</li><li><span class="check">✓</span> Get a response through WhatsApp</li></ul>
+          <p class="gallery-note" style="text-align:left">This introductory copy is a draft for client review. Confirm the company's history, capabilities and preferred wording before launch.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery" id="work">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Selected work</div><h2>Show the world what you create.</h2><p>A place for real project photographs, finished signage and print examples from the Infiniteye team.</p></div>
+        <div class="gallery-grid">
+          <div class="gallery-tile"><div class="tile-shape"></div><div><strong>Make a bold first impression</strong><small>Portfolio image placeholder</small></div></div>
+          <div class="gallery-tile"><div class="tile-shape"></div><div><strong>Brand moments</strong><small>Portfolio image placeholder</small></div></div>
+          <div class="gallery-tile"><div class="tile-shape"></div><div><strong>Print in colour</strong><small>Portfolio image placeholder</small></div></div>
+          <div class="gallery-tile"><div class="tile-shape"></div><div><strong>Standout displays</strong><small>Portfolio image placeholder</small></div></div>
+          <div class="gallery-tile"><div class="tile-shape"></div><div><strong>Details that matter</strong><small>Portfolio image placeholder</small></div></div>
+        </div>
+        <p class="gallery-note">Illustrative placeholders only. Replace with photographs of the client's own completed work before publishing.</p>
+      </div>
+    </section>
+
+    <div class="cta-band" id="contact"><div class="container"><div class="cta-panel"><div><h2>Have a project in mind?</h2><p>Tell Infiniteye what you need. Start your enquiry directly on WhatsApp.</p></div><a class="btn" href="https://wa.me/27784193589?text=Hi%20Infiniteye%20Print%20%26%20Signage%2C%20I%20would%20like%20to%20discuss%20a%20print%20or%20signage%20project." target="_blank" rel="noopener"> <span style="font-size:18px">◉</span> Chat with us on WhatsApp ↗</a></div></div></div>
+  </main>
+
+  <footer>
+    <div class="container"><div class="footer-grid">
+      <div class="footer-intro"><img class="footer-logo" src="assets/infiniteye-logo-concept.png" alt="Infiniteye Print and Signage logo concept"><p>Print · Design · Brand · Inspire. Get in touch to discuss your next print or signage project.</p></div>
+      <div class="footer-col"><h4>Explore</h4><a href="#home">Home</a><a href="#services">Services</a><a href="#about">About</a><a href="#work">Our work</a></div>
+      <div class="footer-col"><h4>Get in touch</h4><a href="https://wa.me/27784193589" target="_blank" rel="noopener">WhatsApp: +27 78 419 3589</a><p>Bellville, Cape Town<br>Western Cape, South Africa</p><a href="https://wa.me/27784193589?text=Hi%20Infiniteye%2C%20I%20found%20your%20website." target="_blank" rel="noopener">Send an enquiry ↗</a></div>
+    </div><div class="copyright"><span>© <span id="year"></span> Infiniteye Print & Signage. All rights reserved.</span><span>Website concept by KUBO IT SOLUTIONS</span></div></div>
+  </footer>
+
+  <a class="wa-float" href="https://wa.me/27784193589?text=Hi%20Infiniteye%20Print%20%26%20Signage%2C%20I%20found%20your%20website%20and%20would%20like%20to%20make%20an%20enquiry." target="_blank" rel="noopener" aria-label="Chat to Infiniteye on WhatsApp"><span class="wa-label">Chat with us on WhatsApp</span><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.02 3.2A12.7 12.7 0 0 0 5.1 22.4L3.3 28.8l6.55-1.72A12.7 12.7 0 1 0 16.02 3.2Zm0 23.1c-1.98 0-3.92-.53-5.62-1.54l-.4-.24-3.89 1.02 1.04-3.79-.26-.4a10.37 10.37 0 1 1 9.13 4.95Zm5.69-7.77c-.31-.16-1.84-.91-2.12-1.02-.29-.1-.5-.16-.71.16-.21.31-.81 1.02-.99 1.23-.18.21-.36.23-.67.08-.31-.16-1.31-.48-2.49-1.53-.92-.82-1.54-1.84-1.72-2.15-.18-.31-.02-.48.14-.63.14-.14.31-.36.47-.54.16-.18.21-.31.31-.52.1-.21.05-.39-.03-.55-.08-.16-.71-1.71-.97-2.34-.25-.61-.51-.53-.71-.54h-.61c-.21 0-.55.08-.84.39-.29.31-1.1 1.07-1.1 2.62s1.13 3.04 1.29 3.25c.16.21 2.22 3.39 5.37 4.75.75.32 1.33.51 1.79.65.75.24 1.43.21 1.97.13.6-.09 1.84-.75 2.1-1.47.26-.73.26-1.35.18-1.48-.08-.13-.29-.21-.6-.37Z"/></svg></a>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.getElementById('menuToggle');
+    const nav = document.getElementById('navlinks');
+    toggle.addEventListener('click', () => { const open = nav.classList.toggle('open'); toggle.setAttribute('aria-expanded', String(open)); });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => { nav.classList.remove('open'); toggle.setAttribute('aria-expanded','false'); }));
+  </script>
+</body>
+</html>
